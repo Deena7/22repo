@@ -17,4 +17,5 @@ public class EvenOddCheck {
         scanner.close();
     }
 }
-
+
+HERE MY 1ST UPDATE 
